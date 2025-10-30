@@ -1,0 +1,62 @@
+.base
+{
+	width: 400px;
+
+	margin: 10px auto;
+	padding: 15px;
+
+	border: 2px solid #ccc;
+	border-radius: 8px;
+
+	box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.happy
+{
+	background-color: #c9f7d4ff;
+}
+
+.neutral
+{
+	background-color: #e5e6e7ff;
+}
+
+.sad
+{
+	background-color: #fab4bbff;
+}
+
+.default
+{
+	background-color: #dcdcdcff;
+	border-color: #fefefe;
+}
+
+.mood-text
+{
+	margin: 0;
+
+	font-size: 18px;
+	font-weight: bold;
+
+	color: #333333;
+}
+
+.mood-comment
+{
+	margin: 5px 0 0;
+
+	font-size: 14px;
+
+	color: #666666;
+}
+
+.mood-text-default
+{
+	margin: 0;
+	
+	font-size: 18px;
+	font-style: italic;
+
+	color: #333333;
+}
